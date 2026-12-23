@@ -28,7 +28,7 @@ For this additional part of the project I wanted to try and create some addition
 Images 7 & 8 Additional Rules and Bastion Connection
 
 ## Project Outcome
-This project was designed to give me beginner hands on experience in an Azure cloud environment. In doing so I was able to create a Windows server machine and troubleshoot how this can be changed inside Azure. I gained experience inside the network security group creating rules and deploying Bastion for another method of RDP connection. 
+This project was designed to give me beginner hands on experience in an Azure cloud environment. In doing so I was able to create a Windows server machine and learn how this can be changed inside Azure. I gained experience inside the network security group creating rules and deploying Bastion for another method of RDP connection. The issues I was facing allowed me to keep troubleshooting and looking inside new parts of Azure, learning along the way, making this a very useful project in understanding cloud security.
 
 
 
